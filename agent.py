@@ -1,4 +1,5 @@
-import ollama
+#Código para um agente de cálculo matemático usando o modelo Gemma3:1b da Ollama
+#feito para fins de estudo e aprendizado. 
 
 MODEL = "gemma3:1b"
 
